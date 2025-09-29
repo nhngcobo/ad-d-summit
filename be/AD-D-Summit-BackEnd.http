@@ -1,0 +1,6 @@
+@AD_D_Summit_BackEnd_HostAddress = http://localhost:1444
+
+GET {{AD_D_Summit_BackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
